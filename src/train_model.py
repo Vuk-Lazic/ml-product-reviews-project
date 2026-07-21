@@ -6,7 +6,7 @@ from sklearn.pipeline import Pipeline
 from sklearn.ensemble import RandomForestClassifier
 import joblib
  
-df = pd.read_csv("product_reviews_full.csv")
+df = pd.read_csv("product_reviews_full.csv.csv")
  
 # drop all rows with missing values
 df = df.dropna()
